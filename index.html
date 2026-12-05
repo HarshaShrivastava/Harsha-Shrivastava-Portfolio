@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harsha Shrivastava — MBA Candidate | Marketing, Strategy & Research</title>
-<meta name="description" content="Portfolio of Harsha Shrivastava — MBA candidate at Delhi School of Management, DTU, and B.Sc. Botany (Hons.) graduate. Marketing, go-to-market strategy and research.">
+<title>Harsha Shrivastava — MBA Student | Marketing &amp; Strategy</title>
+<meta name="description" content="Portfolio of Harsha Shrivastava, MBA student (2026–28) at Delhi School of Management, DTU. Marketing, business strategy, market research and digital communication.">
 <meta property="og:title" content="Harsha Shrivastava — Portfolio">
-<meta property="og:description" content="Grounded in science, growing into strategy. MBA candidate at DSM–DTU with a research background.">
+<meta property="og:description" content="MBA student at DSM, DTU with practical marketing exposure and an analytical foundation.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0B1F17">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -265,9 +265,85 @@
   #top{position:fixed; right:22px; bottom:22px; width:46px; height:46px; border-radius:50%; border:0; background:var(--gold); color:var(--night); font-size:18px; cursor:pointer; box-shadow:var(--shadow); opacity:0; pointer-events:none; transform:translateY(10px); transition:.3s; z-index:80;}
   #top.show{opacity:1; pointer-events:auto; transform:none;}
 
+
+  /* content-fusion additions (reuse existing tokens) */
+  .descriptor{font-family:'IBM Plex Mono',monospace; font-size:12.5px; letter-spacing:.06em; color:var(--gold-soft); margin:18px 0 0;}
+  .hero h1{max-width:16ch;}
+  .interest-label{font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-deep); margin:26px 0 12px;}
+  .why-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
+  .why-grid .skill-card h3{margin-bottom:10px;}
+  .why-grid .skill-card p{margin:0; color:var(--ink-soft); font-size:14.5px;}
+  .why-grid .n{font-family:'IBM Plex Mono',monospace; font-size:12px; color:var(--gold-deep); letter-spacing:.1em; display:block; margin-bottom:12px;}
+  .closing{font-family:'Fraunces',serif; font-style:italic; font-size:1.3rem; color:var(--emerald); margin:40px 0 0; max-width:48ch; border-left:3px solid var(--gold); padding-left:20px;}
+  .cert-line{margin-top:26px; display:flex; align-items:center; gap:12px; flex-wrap:wrap; color:var(--ink-soft); font-size:14px;}
+  .exp-learn{margin:14px 0 0; font-size:14px; color:var(--ink-soft);}
+  .exp-learn b{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-deep); font-weight:500; margin-right:8px;}
+  .exp-card .p-skills{margin-top:14px;}
+  .p-body dl{margin:0 0 18px; flex:1;}
+  .p-body dt{font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-deep); margin-top:2px;}
+  .p-body dd{margin:2px 0 12px; color:var(--ink-soft); font-size:14.5px;}
+  .p-flow{list-style:none; margin:0; padding:0; display:flex; gap:6px; flex-wrap:wrap; position:relative; z-index:1; max-width:78%;}
+  .p-flow li{font-size:11px; padding:3px 9px; border-radius:999px; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.25);}
+
+
+  /* ===== Experience & Projects: Index 21 format, Index 16 colours ===== */
+  .tags{display:flex; flex-wrap:wrap; gap:8px; list-style:none; margin:0; padding:0;}
+  .tags li{font-size:12.8px; padding:5px 11px; border:1px solid var(--line); border-radius:4px; background:var(--paper); color:var(--ink-soft);}
+  .xp-cards{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px;}
+  .xp-card{display:flex; flex-direction:column; background:var(--paper); border:1px solid var(--line); border-top:3px solid var(--gold); border-radius:var(--radius); padding:28px; transition:transform .3s, box-shadow .3s, border-color .3s;}
+  .xp-card:hover{transform:translateY(-5px); box-shadow:var(--shadow);}
+  .xp-card.cur{border-top-color:var(--emerald-bright);}
+  .xc-top{display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px;}
+  .xc-when{font-family:'IBM Plex Mono',monospace; font-size:12.5px; color:var(--ink-soft);}
+  .xc-dur{padding:2px 10px; border-radius:99px; background:var(--gold-soft); font-size:11.5px; font-weight:700; color:var(--gold-deep);}
+  .xp-card.cur .xc-dur{background:#E6F3EC; color:var(--emerald);}
+  .xp-card h3{font-size:1.4rem; font-weight:500; line-height:1.25;}
+  .xp-card .org{margin:6px 0 18px; color:var(--emerald); font-weight:600; font-size:14.5px;}
+  .xc-sec{padding:14px 0 2px; border-top:1px solid var(--line); margin-bottom:12px;}
+  .xc-sec h4{margin:0 0 8px; font-family:'IBM Plex Mono',monospace; font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold-deep); font-weight:500;}
+  .xc-sec ul{margin:0; padding-left:18px; color:var(--ink-soft); font-size:14.5px;}
+  .xc-sec p{margin:0; color:var(--ink-soft); font-size:14.5px;}
+  .xp-card .tags{margin-top:auto; padding-top:8px;}
+  .visual{background:var(--night); color:#fff; padding:26px 28px; min-height:150px; display:flex; flex-direction:column; justify-content:center; gap:12px;}
+  .visual.alt{background:var(--emerald);}
+  .visual small{font-family:'IBM Plex Mono',monospace; font-size:11.5px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--gold-soft);}
+  .flow{display:grid; grid-template-columns:repeat(4,1fr); gap:6px; list-style:none; margin:0; padding:0;}
+  .flow li{border-top:2px solid var(--gold); padding-top:8px; font-size:13px; line-height:1.35;}
+  .project h3{font-size:1.45rem; margin-bottom:16px;}
+  .p-body{align-items:flex-start; padding:28px;}
+  .p-body dl{margin:0 0 18px; font-size:14.5px; flex:0 0 auto;}
+  .p-body dt{font-family:'Inter',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:.1em; color:var(--ink); margin-top:12px;}
+  .p-body dd{margin:3px 0 0;}
+  .project .tags{margin-bottom:22px;}
+  .project .p-link{margin-top:auto;}
+  @media (max-width:900px){ .xp-cards{grid-template-columns:minmax(0,1fr);} }
+  @media (max-width:580px){ .flow{grid-template-columns:repeat(2,1fr); gap:12px;} .xp-card,.p-body{padding:22px;} }
+
+
+  /* interests map (from Index 21, Index 16 colours) */
+  .interest-map{margin:0; padding:0;}
+  .map{position:relative; aspect-ratio:1; max-width:380px; margin:0 auto;}
+  .map svg{position:absolute; inset:0; width:100%; height:100%; fill:none;}
+  .orbit{stroke:rgba(156,116,37,.6); stroke-width:.35; stroke-dasharray:1.2 2; transform-origin:50px 50px; animation:turn 60s linear infinite;}
+  .orbit.inner{stroke:rgba(31,107,74,.4); animation-direction:reverse; animation-duration:45s;}
+  @keyframes turn{to{transform:rotate(360deg)}}
+  .spokes line{stroke:rgba(20,34,26,.2); stroke-width:.35; transition:stroke .25s, stroke-width .25s;}
+  .spokes line.on{stroke:var(--gold-deep); stroke-width:.9; stroke-dasharray:3 2; animation:flowdash 1s linear infinite;}
+  @keyframes flowdash{to{stroke-dashoffset:-5}}
+  .core{position:absolute; left:50%; top:50%; width:30%; aspect-ratio:1; transform:translate(-50%,-50%); border-radius:50%; background:linear-gradient(135deg,var(--emerald),var(--emerald-bright)); color:#fff; display:grid; place-items:center; text-align:center; font-family:'Fraunces',serif; font-size:1.05rem; line-height:1.2; box-shadow:0 0 0 6px rgba(47,163,107,.15);}
+  .interest-row{margin-top:56px; align-items:center;}
+  .int-title{font-size:clamp(1.5rem,2.4vw,2rem); font-weight:500; line-height:1.2; margin-bottom:12px;}
+  .int-lead{color:var(--ink-soft); margin:0 0 22px; max-width:46ch;}
+  .interest-row .tag-row{max-width:520px;}
+  @media (max-width:900px){.interest-row{margin-top:40px;}}
+  .node{position:absolute; transform:translate(-50%,-50%); width:27%; aspect-ratio:1; border-radius:50%; border:1px solid rgba(11,31,23,.25); background:var(--night-2); color:#fff; font:inherit; font-size:.74rem; box-shadow:0 10px 22px -14px rgba(11,31,23,.5); font-weight:700; line-height:1.25; padding:4px; cursor:pointer; transition:background .25s, color .25s, scale .25s;}
+  .node:hover,.node.on{background:var(--gold); color:var(--night); scale:1.1;}
+  .interest-map figcaption{min-height:3.4em; margin-top:14px; text-align:center; font-size:14px; color:var(--ink-soft);}
+  @media (max-width:360px){.node{font-size:.66rem}}
+
   /* responsive */
   @media (max-width:900px){
-    .hero-grid,.about-grid,.skill-grid,.project-grid,.contact-cards{grid-template-columns:1fr;}
+    .hero-grid,.about-grid,.skill-grid,.why-grid,.project-grid,.contact-cards{grid-template-columns:1fr;}
     .ws-grid{grid-template-columns:1fr 1fr;}
     .stats-grid{grid-template-columns:1fr 1fr;}
     .stat:nth-child(2){border-right:0;} .stat:nth-child(-n+2){border-bottom:1px solid var(--line);}
@@ -300,10 +376,11 @@
     <button class="burger" id="burger" aria-label="Toggle menu">☰</button>
     <ul class="nav-links" id="links">
       <li><a href="#about">About</a></li>
+      <li><a href="#why">Why Me</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#workshops">Beyond Class</a></li>
+      <li><a href="#workshops">Learning</a></li>
       <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
   </div>
@@ -317,10 +394,11 @@
 
   <div class="wrap hero-grid">
     <div>
-      <div class="kicker reveal"><span class="dot"></span>MBA Candidate · Delhi School of Management, DTU</div>
-      <h1 class="reveal d1">Grounded in science, <em>growing</em> into strategy.</h1>
-      <div class="typed-line reveal d2">I bring a researcher's rigour to <b id="typed"></b><span class="caret"></span></div>
-      <p class="hero-sub reveal d3">I'm Harsha Shrivastava — a B.Sc. Botany (Hons.) graduate pursuing my MBA, with marketing experience — first as an intern, then as a freelancer — at a Delhi-based IT distribution business. My work ranges from PRISMA systematic reviews and lab experiments to go-to-market plans and client-facing business decks.</p>
+      <div class="kicker reveal"><span class="dot"></span>MBA 2026–28 · Delhi School of Management, DTU</div>
+      <h1 class="reveal d1">Turning insights into strategy. <em>Strategy into impact.</em></h1>
+      <div class="typed-line reveal d2">I'm building my MBA around <b id="typed"></b><span class="caret"></span></div>
+      <p class="hero-sub reveal d3">I bring practical exposure to marketing, client engagement and business presentations, backed by a research-oriented, analytical foundation from my degree in Botany. I enjoy understanding business challenges and translating insights into meaningful strategies.</p>
+      <p class="descriptor reveal d3">MBA Student | Marketing &amp; Strategy | Business Research | Digital Communication</p>
       <div class="btns reveal d4">
         <a class="btn primary" href="#projects">View my work →</a>
         <a class="btn ghost" href="#contact">Get in touch</a>
@@ -376,8 +454,8 @@
         <img src="assets/profile.jpg" alt="Portrait of Harsha Shrivastava" onerror="this.style.display='none'">
       </div>
       <div class="chip c1">🎓<div>MBA 2026–28<small>DSM, DTU</small></div></div>
-      <div class="chip c2">🌿<div>B.Sc. Botany (Hons.)<small>University of Delhi</small></div></div>
-      <div class="chip c3">📈<div>Marketing & Strategy<small>Intern &amp; freelance</small></div></div>
+      <div class="chip c2">🌿<div>B.Sc. Botany (Hons.)<small>Science foundation</small></div></div>
+      <div class="chip c3">📈<div>Marketing & Strategy<small>Intern &amp; part-time</small></div></div>
     </div>
   </div>
   <div class="scroll-cue">Scroll<span></span></div>
@@ -386,10 +464,10 @@
 <div class="stats-wrap">
   <div class="wrap">
     <div class="stats-grid reveal">
-      <div class="stat"><div class="num"><span data-count="18">0</span><sup>mo</sup></div><div class="lbl">Months with Universal Marketing<br>(3 intern + 15 freelance)</div></div>
-      <div class="stat"><div class="num"><span data-count="6">0</span></div><div class="lbl">Featured projects</div></div>
-      <div class="stat"><div class="num"><span data-count="1">0</span></div><div class="lbl">PRISMA systematic review<br>(co-authored)</div></div>
-      <div class="stat"><div class="num"><span data-count="1">0</span></div><div class="lbl">Dissertation<br>(17 chapters)</div></div>
+      <div class="stat"><div class="num"><span data-count="18">0</span><sup>mo</sup></div><div class="lbl">Months of marketing work<br>(3 intern + 15 part-time)</div></div>
+      <div class="stat"><div class="num"><span data-count="2">0</span></div><div class="lbl">Campus roles<br>(M3 Mcube &amp; Placement Cell)</div></div>
+      <div class="stat"><div class="num"><span data-count="1">0</span></div><div class="lbl">Go-to-market plan<br>(ProChai, Delhi-NCR)</div></div>
+      <div class="stat"><div class="num"><span data-count="6">0</span></div><div class="lbl">Projects across strategy,<br>business &amp; research</div></div>
     </div>
   </div>
 </div>
@@ -399,177 +477,208 @@
     <div class="about-grid">
       <div class="reveal">
         <div class="eyebrow">About</div>
-        <h2 style="font-size:clamp(1.8rem,3vw,2.4rem); font-weight:500; margin-bottom:20px; line-height:1.15;">An analytical mindset applied to business problems.</h2>
-        <p>I began my academic path in botany, where I learned to build an argument from evidence — searching literature systematically, running controlled experiments, and writing up findings with precision. That training now shapes how I approach business: I treat a go-to-market plan or a client deck with the same discipline I'd bring to a systematic review.</p>
-        <p>I spent three months as a Marketing Intern at Universal Marketing, then worked with them part-time on freelance projects for another 15 months. My work involved research and client-facing communication — managing social promotion, supporting client relations, and designing company profiles and presentations.</p>
-        <p>This portfolio covers the projects, reports and presentations that trace that path — from moong bean germination trials to a chai brand's go-to-market strategy.</p>
-        <div class="quote">Evidence first. Strategy second. Story always.</div>
+        <h2 style="font-size:clamp(1.8rem,3vw,2.4rem); font-weight:500; margin-bottom:20px; line-height:1.15;">An MBA student focused on marketing and strategy.</h2>
+        <p>I am pursuing my MBA (2026–28) at Delhi School of Management, Delhi Technological University. My interests lie in marketing, business strategy, consulting and business research, and in understanding how consumers decide and how businesses respond.</p>
+        <p>Before the MBA, I spent three months as a Marketing Intern at Universal Marketing and another 15 months working with them part-time on freelance projects. The work covered social media promotion, client relations, company profiles and presentations.</p>
+        <p>At DSM, I am a member of the content team of M3 Mcube, the marketing society, and of the Corporate Relations &amp; Placement Committee.</p>
+        <p>My B.Sc. in Botany (Hons.) adds a research discipline to this: searching for evidence, testing it and writing up findings precisely.</p>
+        <div class="quote">Science taught me to analyse. Management taught me to think strategically. Marketing lets me connect ideas with people and markets.</div>
       </div>
       <div class="reveal d2">
         <div class="eyebrow">Education</div>
         <ul class="timeline">
-          <li class="tl-item now"><div class="tl-year">2026 – 2028</div><div class="tl-name">MBA</div><div class="tl-school">Delhi School of Management, DTU</div><span class="tl-tag">In progress</span></li>
-          <li class="tl-item"><div class="tl-year">2023 – 2026</div><div class="tl-name">B.Sc. Botany (Hons.)</div><div class="tl-school">Acharya Narendra Dev College, University of Delhi</div></li>
+          <li class="tl-item"><div class="tl-year">Next</div><div class="tl-name">Marketing &amp; strategy roles</div><div class="tl-school">Open to internship and project opportunities</div></li>
+          <li class="tl-item now"><div class="tl-year">2026 – 2028</div><div class="tl-name">Master of Business Administration (MBA)</div><div class="tl-school">Delhi School of Management, DTU</div><span class="tl-tag">In progress · You are here</span></li>
+          <li class="tl-item"><div class="tl-year">2023 – 2026</div><div class="tl-name">B.Sc. Botany (Hons.)</div><div class="tl-school">Acharya Narendra Dev College, University of Delhi</div><span class="tl-tag">Science foundation</span></li>
           <li class="tl-item"><div class="tl-year">2021 – 2022</div><div class="tl-name">12th Class</div><div class="tl-school">Hiramani Higher Secondary School, GSEB</div></li>
           <li class="tl-item"><div class="tl-year">2019 – 2020</div><div class="tl-name">10th Class</div><div class="tl-school">Calorx Public School, CBSE</div></li>
         </ul>
       </div>
     </div>
+
+    <div class="about-grid interest-row">
+      <div class="reveal">
+        <div class="eyebrow">Areas of interest</div>
+        <h3 class="int-title">Where my curiosity points.</h3>
+        <p class="int-lead">Select a topic on the graphic to see where it shows up in my work.</p>
+        <div class="tag-row"><span class="tag">Marketing &amp; brand management</span><span class="tag">Business strategy &amp; consulting</span><span class="tag">Market research &amp; consumer behaviour</span><span class="tag">Go-to-market strategy</span><span class="tag">Digital marketing &amp; social media</span><span class="tag">Business development</span><span class="tag">Corporate communication &amp; client engagement</span><span class="tag">Business analysis &amp; decision-making</span></div>
+      </div>
+      <figure class="interest-map reveal d2" aria-label="My areas of interest">
+          <div class="map">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><circle class="orbit" cx="50" cy="50" r="37"/><circle class="orbit inner" cx="50" cy="50" r="22"/><g class="spokes"><line x1="50" y1="50" x2="50" y2="13"/><line x1="50" y1="50" x2="82" y2="31.5"/><line x1="50" y1="50" x2="82" y2="68.5"/><line x1="50" y1="50" x2="50" y2="87"/><line x1="50" y1="50" x2="18" y2="68.5"/><line x1="50" y1="50" x2="18" y2="31.5"/></g></svg>
+            <div class="core">My<br>interests</div>
+            <button type="button" class="node" style="left:50%;top:13%" data-info="Marketing and brand management, with hands-on social media exposure." aria-pressed="false">Marketing</button><button type="button" class="node" style="left:82%;top:31.5%" data-info="Business strategy, consulting and go-to-market planning." aria-pressed="false">Strategy</button><button type="button" class="node" style="left:82%;top:68.5%" data-info="Market research, consumer behaviour and evidence synthesis." aria-pressed="false">Research</button><button type="button" class="node" style="left:50%;top:87%" data-info="Digital marketing, social media and content." aria-pressed="false">Digital</button><button type="button" class="node" style="left:18%;top:68.5%" data-info="Business development and client engagement." aria-pressed="false">Business Dev</button><button type="button" class="node" style="left:18%;top:31.5%" data-info="Business analysis and strategic decision-making." aria-pressed="false">Analysis</button>
+          </div>
+          <figcaption id="info">Select a topic to explore it.</figcaption>
+        </figure>
+    </div>
   </div>
 </section>
 
-<section id="skills" class="alt">
+<section id="why" class="alt">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Beyond the Resume</div>
+      <h2>Why work with me?</h2>
+      <p>A resume lists what I have done. I built this portfolio to show how I approach problems, develop ideas, research, communicate insights and carry work through, so you can judge the thinking as well as the titles.</p>
+    </div>
+    <div class="why-grid"><div class="skill-card reveal"><span class="n">01</span><h3>Analytical Foundation</h3><p>My science background trained me to approach problems systematically, evaluate evidence and work with research.</p></div><div class="skill-card reveal d1"><span class="n">02</span><h3>Business &amp; Marketing Orientation</h3><p>My MBA is building my understanding of business functions, marketing, management and strategic decision-making.</p></div><div class="skill-card reveal d2"><span class="n">03</span><h3>Practical Exposure</h3><p>At Universal Marketing I worked on social media promotion, client relations, business communication, company profiles and presentations.</p></div><div class="skill-card reveal"><span class="n">04</span><h3>Strategic Thinking</h3><p>My projects include go-to-market planning, market positioning, distribution strategy and the application of business frameworks.</p></div><div class="skill-card reveal d1"><span class="n">05</span><h3>Communication &amp; Collaboration</h3><p>My roles in M3 Mcube and the Corporate Relations &amp; Placement Committee reflect my interest in communication, teamwork and industry engagement.</p></div><div class="skill-card reveal d2"><span class="n">06</span><h3>Learning Agility</h3><p>Moving from science to management reflects my willingness to explore new disciplines, build new skills and apply them in practice.</p></div></div>
+    <p class="closing reveal">What I bring is curiosity, analytical thinking, a business orientation and a willingness to learn and execute.</p>
+  </div>
+</section>
+
+<section id="skills">
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Skills</div>
-      <h2>Tools I use, capabilities I bring</h2>
+      <h2>Capabilities and tools</h2>
+      <p>Drawn from my work experience, projects and training.</p>
     </div>
     <div class="skill-grid">
-      <div class="skill-card reveal"><div class="ico">🛠️</div><h3>Technical &amp; Tools</h3>
-        <div class="tag-row"><span class="tag strong">Microsoft PowerPoint</span><span class="tag strong">Microsoft Excel</span><span class="tag">Microsoft Word</span><span class="tag">Canva Design</span><span class="tag">AI Tools &amp; ChatGPT</span><span class="tag">Data Presentation &amp; Basic Analysis</span></div></div>
-      <div class="skill-card reveal d1"><div class="ico">🔬</div><h3>Research &amp; Strategy</h3>
-        <div class="tag-row"><span class="tag strong">PRISMA Methodology</span><span class="tag">Literature Review</span><span class="tag">Go-to-Market Strategy</span><span class="tag">Evidence Synthesis</span><span class="tag">Analytical Writing</span></div></div>
-      <div class="skill-card reveal"><div class="ico">🤝</div><h3>Soft Skills</h3>
-        <div class="tag-row"><span class="tag">Leadership</span><span class="tag">Teamwork &amp; Collaboration</span><span class="tag">Communication</span><span class="tag">Creative Writing</span></div></div>
-      <div class="skill-card reveal d1"><div class="ico">🏅</div><h3>Certifications</h3>
-        <div class="tag-row"><span class="tag strong">AI Tools &amp; ChatGPT Workshop — Be10x</span></div></div>
+      <div class="skill-card reveal"><div class="ico">📈</div><h3>Marketing &amp; Business Strategy</h3>
+        <div class="tag-row"><span class="tag strong">Go-to-Market Strategy</span><span class="tag strong">Market Segmentation</span><span class="tag">Brand Positioning</span><span class="tag">Channel Strategy</span><span class="tag">Social Media Communication</span></div></div>
+      <div class="skill-card reveal d1"><div class="ico">🔬</div><h3>Business &amp; Analytical</h3>
+        <div class="tag-row"><span class="tag strong">Research &amp; Evidence Synthesis</span><span class="tag">PRISMA Methodology</span><span class="tag">Data Presentation</span><span class="tag">Basic Data Analysis</span><span class="tag">Business Presentations</span></div></div>
+      <div class="skill-card reveal"><div class="ico">🛠️</div><h3>Tools &amp; Technology</h3>
+        <div class="tag-row"><span class="tag strong">Microsoft PowerPoint</span><span class="tag strong">Microsoft Excel</span><span class="tag">Microsoft Word</span><span class="tag">Canva</span><span class="tag">AI Tools &amp; ChatGPT</span></div></div>
+      <div class="skill-card reveal d1"><div class="ico">🤝</div><h3>Professional</h3>
+        <div class="tag-row"><span class="tag">Communication</span><span class="tag">Client Relations</span><span class="tag">Team Collaboration</span><span class="tag">Leadership</span><span class="tag">Content &amp; Creative Writing</span></div></div>
     </div>
+    <div class="cert-line reveal"><span class="tag strong">🏅 Certification</span>AI Tools &amp; ChatGPT Workshop — Be10x</div>
   </div>
 </section>
 
-<section id="experience">
+<section id="experience" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Experience</div>
-      <h2>Where I've applied it</h2>
+      <h2>Marketing exposure and campus roles</h2>
     </div>
-    <div class="exp-stack">
-      <div class="exp-card reveal">
-        <div class="exp-ico">✍️</div>
-        <div>
-          <div class="exp-role">Member, Content Team — M3 Mcube</div>
-          <div class="exp-org">The Marketing Society of Delhi School of Management, DTU</div>
-          <ul class="exp-list"><li>Part of the content team of M3 Mcube, the marketing society of Delhi School of Management, DTU, contributing to the society's content and communication efforts.</li></ul>
-          <span class="badge">Currently working</span>
-        </div>
-        <div class="exp-date">Oct 2026 – Present</div>
-      </div>
-      <div class="exp-card reveal">
-        <div class="exp-ico">🏢</div>
-        <div>
-          <div class="exp-role">Member, Corporate Relations &amp; Placement Committee</div>
-          <div class="exp-org">Delhi School of Management, DTU</div>
-          <ul class="exp-list"><li>Member of the Corporate Relations and Placement Committee, supporting industry engagement and placement-related activities at Delhi School of Management, DTU.</li></ul>
-          <span class="badge">Currently working</span>
-        </div>
-        <div class="exp-date">Oct 2026 – Present</div>
-      </div>
-      <div class="exp-card reveal">
-        <div class="exp-ico">💻</div>
-        <div>
-          <div class="exp-role">Marketing Associate (Part-time)</div>
-          <div class="exp-org">Universal Marketing, New Delhi</div>
-          <ul class="exp-list">
-            <li>Continued with Universal Marketing part-time on a freelance basis, carrying on largely the same work as the internship — social media promotion, client relations, and company profiles and presentations for the B2B IT solutions business.</li>
-          </ul>
-        </div>
-        <div class="exp-date">Nov 2024 – Jan 2026<br>(1 yr 3 mo)</div>
-      </div>
-      <div class="exp-card reveal">
-        <div class="exp-ico">📣</div>
-        <div>
-          <div class="exp-role">Marketing Intern</div>
-          <div class="exp-org">Universal Marketing, New Delhi</div>
-          <ul class="exp-list">
-            <li>Managed social media promotion and client relations, supporting brand visibility and maintaining effective client communication for a B2B IT solutions business.</li>
-            <li>Designed and presented company profiles, reports, and PowerPoint presentations — including the firm's client-facing profile deck — contributing to professional business communication.</li>
-          </ul>
-        </div>
-        <div class="exp-date">Aug 2024 – Oct 2024<br>(3 mo)</div>
-      </div>
+    <div class="xp-cards">
+      <article class="xp-card reveal cur">
+        <div class="xc-top"><span class="xc-when">Oct 2026 – Present</span><span class="xc-dur">Current</span></div>
+        <h3>Member, Content Team</h3><p class="org">M3 Mcube, the Marketing Society of Delhi School of Management, DTU</p>
+        <div class="xc-sec"><h4>My activity</h4><ul><li>Contribute to the content and communication efforts of the marketing society.</li></ul></div>
+        <div class="xc-sec"><h4>Learning</h4><p>Writing and shaping content for a marketing audience, and working within a society’s communication goals.</p></div>
+        <ul class="tags"><li>Content</li><li>Marketing communication</li></ul>
+      </article>
+      <article class="xp-card reveal cur">
+        <div class="xc-top"><span class="xc-when">Oct 2026 – Present</span><span class="xc-dur">Current</span></div>
+        <h3>Member, Corporate Relations &amp; Placement Committee</h3><p class="org">Delhi School of Management, DTU</p>
+        <div class="xc-sec"><h4>My activity</h4><ul><li>Support industry engagement and placement-related activities.</li></ul></div>
+        <div class="xc-sec"><h4>Learning</h4><p>How industry engagement is organised, and how to coordinate with a team on shared activities.</p></div>
+        <ul class="tags"><li>Industry engagement</li><li>Teamwork</li></ul>
+      </article>
+      <article class="xp-card reveal">
+        <div class="xc-top"><span class="xc-when">Nov 2024 – Jan 2026</span><span class="xc-dur">1 yr 3 mo · Freelance basis</span></div>
+        <h3>Marketing Associate (Part-time)</h3><p class="org">Universal Marketing, New Delhi</p>
+        <div class="xc-sec"><h4>My activity</h4><ul><li>Continued the internship’s core work for a B2B IT solutions business: social media promotion and client relations.</li><li>Worked on company profiles and presentations.</li></ul></div>
+        <div class="xc-sec"><h4>Learning</h4><p>Keeping client communication and social media work consistent over a longer engagement.</p></div>
+        <ul class="tags"><li>Social media</li><li>Client relations</li><li>Presentations</li></ul>
+      </article>
+      <article class="xp-card reveal">
+        <div class="xc-top"><span class="xc-when">Aug 2024 – Oct 2024</span><span class="xc-dur">3 months</span></div>
+        <h3>Marketing Intern</h3><p class="org">Universal Marketing, New Delhi</p>
+        <div class="xc-sec"><h4>My activity</h4><ul><li>Managed social media promotion and client relations, supporting brand visibility and client communication for a B2B IT solutions business.</li><li>Designed and presented company profiles, reports and PowerPoint presentations, including the firm’s client-facing profile deck.</li></ul></div>
+        <div class="xc-sec"><h4>Learning</h4><p>How social media and clear client-facing material support brand visibility for a B2B business.</p></div>
+        <ul class="tags"><li>Brand visibility</li><li>Client communication</li><li>Business presentations</li></ul>
+      </article>
     </div>
   </div>
 </section>
 
-<section id="projects" class="alt">
+<section id="projects">
   <div class="wrap">
     <div class="section-head reveal">
       <div class="eyebrow">Selected Work</div>
-      <h2>A field collection of projects</h2>
-      <p>Each project is catalogued like a specimen — what it is, and what it demonstrates.</p>
+      <h2>Selected projects &amp; strategic work</h2>
+      <p>Business and marketing work first, followed by research that shows how I handle evidence.</p>
     </div>
-    <div class="filters reveal" id="filters">
-      <button class="filter on" data-f="all">All</button>
-      <button class="filter" data-f="biz">Business &amp; Marketing</button>
-      <button class="filter" data-f="sci">Research &amp; Science</button>
+    <div class="filters reveal" id="filters" role="group" aria-label="Filter projects">
+      <button class="filter on" data-f="all" aria-pressed="true">All Projects</button>
+      <button class="filter" data-f="strategy" aria-pressed="false">Marketing &amp; Strategy</button>
+      <button class="filter" data-f="research" aria-pressed="false">Business Research</button>
+      <button class="filter" data-f="academic" aria-pressed="false">Academic Research</button>
     </div>
     <div class="project-grid" id="pgrid">
-
-      <article data-drive="https://docs.google.com/presentation/d/1ves1J7K-vK0IWcWG0cy9Opl6m6WuRqaK/edit" class="project reveal" data-cat="biz">
-        <div class="p-banner g-gold"><span class="p-code">Specimen No. 01</span><span class="emoji">💼</span></div>
-        <div class="p-body"><div class="p-cat">Internship Deliverable</div>
-          <h3>Universal Marketing — Company Profile Deck</h3>
-          <p>Designed and presented Universal Marketing's B2B company profile — partner brand portfolio (HP, Dell, Lenovo, Samsung, LG, Apple, Canon), team credentials, and value proposition — used in real client conversations during the internship.</p>
-          <div class="p-skills"><span>Client-facing design</span><span>Brand portfolio communication</span><span>Business presentation</span></div></div>
-      </article>
-
-      <article data-drive="https://drive.google.com/file/d/1OYHbIrBZIpBdDCN-IduUQrjcV5cQKh7h/view" class="project reveal d1" data-cat="biz">
-        <div class="p-banner g-night"><span class="p-code">Specimen No. 02</span><span class="emoji">☕</span></div>
-        <div class="p-body"><div class="p-cat">Business Strategy</div>
+      <article class="project reveal" data-cat="strategy research">
+        <div class="visual"><small>Four-channel distribution plan</small><ol class="flow"><li>Canteen tie-ups</li><li>Quick commerce</li><li>Content</li><li>Campus launch</li></ol></div>
+        <div class="p-body">
+          <p class="p-cat">Marketing &amp; Strategy · Go-to-Market</p>
           <h3>ProChai — Go-to-Market Strategy</h3>
-          <p>End-to-end GTM plan for ProChai, a protein-fortified instant chai premix positioned for hostel and PG students in Delhi-NCR. Covers customer insight, positioning, a four-channel distribution plan (canteen tie-ups, quick commerce, content, campus launch), and a Week-4 KPI framework.</p>
-          <div class="p-skills"><span>Market segmentation</span><span>Positioning</span><span>Channel strategy</span><span>KPI design</span></div></div>
+          <dl><dt>Objective</dt><dd>Plan the go-to-market for a protein-fortified instant chai premix aimed at hostel and PG students in Delhi-NCR.</dd><dt>Approach</dt><dd>An end-to-end plan covering customer insight, positioning, four-channel distribution (canteen tie-ups, quick commerce, content, campus launch) and a Week-4 KPI framework.</dd></dl>
+          <ul class="tags"><li>Market segmentation</li><li>Positioning</li><li>Channel strategy</li><li>KPI design</li></ul>
+          <a class="p-link" href="https://drive.google.com/file/d/1OYHbIrBZIpBdDCN-IduUQrjcV5cQKh7h/view" target="_blank" rel="noopener" aria-label="View project: ProChai — Go-to-Market Strategy">View Project ↗</a>
+        </div>
       </article>
-
-      <article data-drive="https://drive.google.com/file/d/1N0PE5Tgc_3uKKhGfhPBsgnVIHV7AJAYf/view" class="project reveal" data-cat="sci">
-        <div class="p-banner g-green"><span class="p-code">Specimen No. 03</span><span class="emoji">♻️</span></div>
-        <div class="p-body"><div class="p-cat">Dissertation · Sustainability</div>
+      <article class="project reveal d1" data-cat="strategy">
+        <div class="visual alt"><small>What the profile communicates</small><ol class="flow"><li>Partner brands</li><li>Team credentials</li><li>Value proposition</li><li>Client conversations</li></ol></div>
+        <div class="p-body">
+          <p class="p-cat">Marketing &amp; Communication · Internship Deliverable</p>
+          <h3>Universal Marketing — Company Profile Deck</h3>
+          <dl><dt>Objective</dt><dd>Present the firm’s B2B company profile clearly in client conversations.</dd><dt>Approach</dt><dd>Designed and presented the deck, bringing together the partner brand portfolio (HP, Dell, Lenovo, Samsung, LG, Apple, Canon), team credentials and value proposition. It was used in real client conversations during the internship.</dd></dl>
+          <ul class="tags"><li>Client-facing design</li><li>Brand portfolio communication</li><li>Business presentation</li></ul>
+          <a class="p-link" href="https://docs.google.com/presentation/d/1ves1J7K-vK0IWcWG0cy9Opl6m6WuRqaK/edit" target="_blank" rel="noopener" aria-label="View project: Universal Marketing — Company Profile Deck">View Project ↗</a>
+        </div>
+      </article>
+      <article class="project reveal" data-cat="research academic">
+        
+        <div class="p-body">
+          <p class="p-cat">Business Research · Dissertation</p>
           <h3>Circular Economy for Natural Resource Management</h3>
-          <p>17-chapter dissertation applying circular economy frameworks — ReSOLVE, the 9R hierarchy, and the Butterfly Diagram — to botanical resource management, drawing on global case studies from China's bamboo economy to Sikkim's organic mission.</p>
-          <div class="p-skills"><span>Long-form research</span><span>Framework application</span><span>Case study analysis</span><span>Policy recommendations</span></div></div>
+          <dl><dt>Objective</dt><dd>Apply circular economy thinking to botanical resource management.</dd><dt>Approach</dt><dd>A 17-chapter dissertation using the ReSOLVE framework, the 9R hierarchy and the Butterfly Diagram, with global case studies from China’s bamboo economy to Sikkim’s organic mission.</dd></dl>
+          <ul class="tags"><li>Framework application</li><li>Case study analysis</li><li>Long-form research</li><li>Policy recommendations</li></ul>
+          <a class="p-link" href="https://drive.google.com/file/d/1N0PE5Tgc_3uKKhGfhPBsgnVIHV7AJAYf/view" target="_blank" rel="noopener" aria-label="View project: Circular Economy for Natural Resource Management">View Project ↗</a>
+        </div>
       </article>
-
-      <article data-drive="https://drive.google.com/file/d/1mNcDamD4FqgexQSaHVR2VoXBOusC_8hj/view" class="project reveal d1" data-cat="sci">
-        <div class="p-banner g-teal"><span class="p-code">Specimen No. 04</span><span class="emoji">🧬</span></div>
-        <div class="p-body"><div class="p-cat">Academic Research</div>
+      <article class="project reveal d1" data-cat="academic">
+        
+        <div class="p-body">
+          <p class="p-cat">Academic Research · Systematic Review</p>
           <h3>Plant Microbiome &amp; Root–Bacteria Interactions</h3>
-          <p>Co-authored a PRISMA 2020 systematic review of 12 peer-reviewed studies (2022–2025), screening 48 initial records through identification, screening, and eligibility phases to synthesize evidence on nitrogen fixation, induced systemic resistance, and microbiome engineering.</p>
-          <div class="p-skills"><span>Systematic review</span><span>PRISMA methodology</span><span>Evidence synthesis</span><span>Scientific writing</span></div></div>
+          <dl><dt>Objective</dt><dd>Synthesise evidence on nitrogen fixation, induced systemic resistance and microbiome engineering.</dd><dt>Approach</dt><dd>Co-authored a PRISMA 2020 systematic review of 12 peer-reviewed studies (2022–2025), screening 48 initial records through identification, screening and eligibility phases.</dd></dl>
+          <ul class="tags"><li>Systematic review</li><li>PRISMA methodology</li><li>Evidence synthesis</li><li>Scientific writing</li></ul>
+          <a class="p-link" href="https://drive.google.com/file/d/1mNcDamD4FqgexQSaHVR2VoXBOusC_8hj/view" target="_blank" rel="noopener" aria-label="View project: Plant Microbiome &amp; Root–Bacteria Interactions">View Project ↗</a>
+        </div>
       </article>
-
-      <article data-drive="https://docs.google.com/presentation/d/1H5IbdkGVkFYV5wTmMt65mh5-8DvOwumr/edit" class="project reveal" data-cat="sci">
-        <div class="p-banner g-green"><span class="p-code">Specimen No. 05</span><span class="emoji">🌾</span></div>
-        <div class="p-body"><div class="p-cat">Applied Research</div>
+      <article class="project reveal" data-cat="research academic">
+        
+        <div class="p-body">
+          <p class="p-cat">Business Research · Comparative Analysis</p>
           <h3>Biofertilizer &amp; Pesticide Usage in Indian Agriculture</h3>
-          <p>17-slide data-driven presentation analyzing the chemical composition and mechanisms of action of major biofertilizers and pesticides, with a comparative state-wise breakdown across Maharashtra, Punjab, UP, Karnataka, and Tamil Nadu.</p>
-          <div class="p-skills"><span>Data presentation</span><span>Comparative analysis</span><span>Chemistry-to-agronomy translation</span></div></div>
+          <dl><dt>Objective</dt><dd>Examine major biofertilizers and pesticides and compare their usage across states.</dd><dt>Approach</dt><dd>A 17-slide data-driven presentation on chemical composition and mechanisms of action, with a state-wise breakdown of Maharashtra, Punjab, UP, Karnataka and Tamil Nadu.</dd></dl>
+          <ul class="tags"><li>Data presentation</li><li>Comparative analysis</li><li>Chemistry-to-agronomy translation</li></ul>
+          <a class="p-link" href="https://docs.google.com/presentation/d/1H5IbdkGVkFYV5wTmMt65mh5-8DvOwumr/edit" target="_blank" rel="noopener" aria-label="View project: Biofertilizer &amp; Pesticide Usage in Indian Agriculture">View Project ↗</a>
+        </div>
       </article>
-
-      <article data-drive="https://docs.google.com/presentation/d/1SNWx1BAg_y-70RqGfJsxBYy8RoWiD9zG/edit" class="project reveal d1" data-cat="sci">
-        <div class="p-banner g-teal"><span class="p-code">Specimen No. 06</span><span class="emoji">🌱</span></div>
-        <div class="p-body"><div class="p-cat">Lab Research</div>
+      <article class="project reveal d1" data-cat="academic">
+        
+        <div class="p-body">
+          <p class="p-cat">Academic Research · Experiment</p>
           <h3>Germination in Moong — Plant Physiology Study</h3>
-          <p>Designed and ran a controlled five-day experiment comparing moong bean germination under sunlight versus darkness, tracking root count, root/shoot length, and fresh/dry weight — recorded and charted in Excel.</p>
-          <div class="p-skills"><span>Experimental design</span><span>Quantitative recording</span><span>Excel analysis</span></div></div>
+          <dl><dt>Objective</dt><dd>Compare moong bean germination under sunlight and darkness.</dd><dt>Approach</dt><dd>Designed and ran a controlled five-day experiment tracking root count, root and shoot length, and fresh and dry weight, recorded and charted in Excel.</dd></dl>
+          <ul class="tags"><li>Experimental design</li><li>Quantitative recording</li><li>Excel analysis</li></ul>
+          <a class="p-link" href="https://docs.google.com/presentation/d/1SNWx1BAg_y-70RqGfJsxBYy8RoWiD9zG/edit" target="_blank" rel="noopener" aria-label="View project: Germination in Moong — Plant Physiology Study">View Project ↗</a>
+        </div>
       </article>
 
     </div>
   </div>
 </section>
 
-<section id="workshops">
+<section id="workshops" class="alt">
   <div class="wrap">
     <div class="section-head reveal">
-      <div class="eyebrow">Beyond the classroom</div>
-      <h2>Workshops, field trips &amp; activities</h2>
+      <div class="eyebrow">Professional Development</div>
+      <h2>Learning beyond the classroom</h2>
     </div>
     <div class="ws-grid">
-      <div class="ws reveal"><span class="e">🎬</span><strong>Campus Creator Lab by Vivo</strong><span class="d">Interactive session on content creation, personal branding, and digital influence for future managers, with the Corporate Relations Committee.</span></div>
+      <div class="ws reveal"><span class="e">🎬</span><strong>Campus Creator Lab by Vivo</strong><span class="d">Interactive session on content creation, personal branding and digital influence for future managers, with the Corporate Relations Committee.</span></div>
       <div class="ws reveal d1"><span class="e">🧩</span><strong>IIC – DTU Workshop</strong><span class="d">Business Model Canvas &amp; Business Model Fit.</span></div>
-      <div class="ws reveal d2"><span class="e">🌍</span><strong>National Symposium &amp; Workshop</strong><span class="d">Hands-on workshop on Ecosystem Restoration &amp; Sustainability.</span></div>
-      <div class="ws reveal"><span class="e">🤖</span><strong>AI Tools &amp; ChatGPT Workshop</strong><span class="d">Hands-on training by Be10x.</span><span class="cert">Certified</span></div>
+      <div class="ws reveal d2"><span class="e">🤖</span><strong>AI Tools &amp; ChatGPT Workshop</strong><span class="d">Hands-on training by Be10x.</span><span class="cert">Certified</span></div>
+      <div class="ws reveal"><span class="e">🌍</span><strong>National Symposium &amp; Workshop</strong><span class="d">Hands-on workshop on Ecosystem Restoration &amp; Sustainability.</span></div>
       <div class="ws reveal d1"><span class="e">🔭</span><strong>Field visit — BRIC–NIPGR</strong><span class="d">National Institute of Plant Genome Research.</span></div>
-      <div class="ws reveal d2"><span class="e">♟️</span><strong>Sports &amp; recreation</strong><span class="d">Chess and Badminton throughout undergraduate studies.</span></div>
+      <div class="ws reveal d2"><span class="e">♟️</span><strong>Chess &amp; Badminton</strong><span class="d">Played throughout undergraduate studies.</span></div>
     </div>
   </div>
 </section>
@@ -578,15 +687,15 @@
   <div class="blob b1"></div>
   <div class="wrap">
     <div class="eyebrow" style="color:var(--gold);">Get in touch</div>
-    <h2 class="reveal">Let's talk research, strategy, or <em>where they meet.</em></h2>
-    <p class="reveal d1">Open to internship and project opportunities in marketing, strategy, and research roles. Reach out — I'd love to hear from you.</p>
+    <h2 class="reveal">Let's start a <em>conversation.</em></h2>
+    <p class="reveal d1">I’m open to internship and project opportunities in marketing, strategy, business development and research. Recruiters, organisations and collaborators are welcome to get in touch.</p>
     <div class="contact-cards reveal d2">
       <div class="c-card"><small>Email</small><span class="addr">harshashrivastava75@gmail.com</span> <button type="button" class="copy-btn" data-copy>Copy</button></div>
       <a class="c-card" href="tel:+919016349172"><small>Phone</small><span>+91-9016349172</span></a>
       <a class="c-card" href="https://www.linkedin.com/in/harsha-shrivastava-18571741b" target="_blank" rel="noopener"><small>LinkedIn</small><span>linkedin.com/in/harsha-shrivastava</span></a>
     </div>
     <div class="fine-print">
-      <span>Harsha Shrivastava · MBA Candidate, DSM–DTU</span>
+      <span>Harsha Shrivastava · MBA Student, DSM–DTU</span>
       <span>Portfolio compiled 2026</span>
     </div>
   </div>
@@ -621,7 +730,7 @@
   links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){links.classList.remove('open');});});
 
   // active link
-  var secs=['about','skills','experience','projects','workshops','contact'].map(function(id){return document.getElementById(id);});
+  var secs=['about','why','skills','experience','projects','workshops','contact'].map(function(id){return document.getElementById(id);});
   var navA=links.querySelectorAll('a:not(.nav-cta)');
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(e){
@@ -631,7 +740,7 @@
   }
 
   // typed text
-  var words=['marketing','go-to-market strategy','business research','content & communication'], t=document.getElementById('typed'), wi=0, ci=0, del=false;
+  var words=['marketing','go-to-market strategy','business research','digital communication'], t=document.getElementById('typed'), wi=0, ci=0, del=false;
   var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(reduce){t.textContent=words[0];}
   else (function tick(){
@@ -675,9 +784,9 @@
   // project filters
   var fbtns=document.querySelectorAll('.filter'), projs=document.querySelectorAll('.project');
   fbtns.forEach(function(b){b.addEventListener('click',function(){
-    fbtns.forEach(function(x){x.classList.remove('on');}); b.classList.add('on');
+    fbtns.forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');}); b.classList.add('on'); b.setAttribute('aria-pressed','true');
     projs.forEach(function(p){
-      var show=b.dataset.f==='all'||p.dataset.cat===b.dataset.f;
+      var show=b.dataset.f==='all'||p.dataset.cat.split(' ').indexOf(b.dataset.f)>-1;
       p.classList.toggle('hide',!show);
       if(show)p.classList.add('in');
     });
@@ -703,6 +812,18 @@
       });
       card.addEventListener('mouseleave',function(){card.style.transform='';});
     });
+  }
+  // interests map
+  var nodes=document.querySelectorAll('.node'), spokes=document.querySelectorAll('.spokes line'), info=document.getElementById('info'), tour;
+  function pick(i){
+    nodes.forEach(function(n,k){n.classList.toggle('on',k===i);n.setAttribute('aria-pressed',String(k===i));spokes[k].classList.toggle('on',k===i);});
+    info.textContent=nodes[i].dataset.info;
+  }
+  nodes.forEach(function(n,i){['mouseenter','focus','click'].forEach(function(ev){n.addEventListener(ev,function(){clearInterval(tour);pick(i);});});});
+  var mapEl=document.querySelector('.interest-map');
+  if(mapEl&&!reduce&&'IntersectionObserver' in window){
+    var mo=new IntersectionObserver(function(es){if(es[0].isIntersecting){mo.disconnect();var st=0;pick(0);st=1;tour=setInterval(function(){if(st>=nodes.length){clearInterval(tour);return;}pick(st);st++;},2200);}},{threshold:.5});
+    mo.observe(mapEl);
   }
 })();
 </script>
